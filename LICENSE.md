@@ -1,4 +1,4 @@
-# 
+# Enhance Wolfram Mathematica for PC | Wolfram Mathematica for Windows with secure Wolfram Mathematica for PC | Wolfram Mathematica for Windows Script | toolboxes + LaTeX-support,
 
 
 
